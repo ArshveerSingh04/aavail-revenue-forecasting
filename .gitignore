@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.log
+.DS_Store
+Thumbs.db
+solution-guidance/logs/
+solution-guidance/ts-data/
+
+cs-train/ts-data/
+cs-production/ts-data/

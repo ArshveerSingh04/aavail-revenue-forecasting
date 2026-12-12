@@ -1,0 +1,2 @@
+samples,rmse,mae,r2,mean_prediction_bias,overpredictions,underpredictions
+91,52651.9412202727,42278.998824175804,0.17894762561216837,-22806.13903736261,25,66
